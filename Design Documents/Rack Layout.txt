@@ -1,0 +1,23 @@
+Front:
++----------------------+
+|        Switch        |
+|        Patch         |
+|        Router        |
+|    Home Assistant    |
+|        Umbrel        |
+|     Airflow blank    |
+|     Blank (UPS)      |
+|     Blank (UPS)      |
++----------------------+
+
+Rear:
++--------------------------------+
+|        Airflow blank           |
+|            Blank               |
+|      Router PSU blank          |
+|         HA PSU blank           |
+|       Umbrel PSU blank         |
+|            Blank               |
+|         Blank (UPS)            |
+|  Blank (UPS, power passthru)   |
++--------------------------------+

@@ -1,0 +1,37 @@
+﻿UPE
+"12/05/2026, 05:14:11 PM"
+,Intel® Ethernet Server Adapter I350-T2V2Specifications
+
+Essentials
+Product Collection,Intel® Ethernet Server Adapter I350 Series
+Code Name,Products formerly Powerville
+Marketing Status,Launched
+Launch Date,Q3'14
+Vertical Segment,Server
+Cable Medium,Copper
+Cabling Type,Cat 5 up to 100m
+Bracket Height,Low Profile and Full Height
+Recommended Customer Price,$102.00-$105.00
+Supported Operating Systems,View now
+
+Networking Specifications
+Port Configuration,Dual
+Data Rate Per Port,1GbE
+Intel® Virtualization Technology for Connectivity (VT-c),Yes
+Speed & Slot Width,5 GT/s x 4 Lane
+Controller,Intel I350
+
+Package Specifications
+System Interface Type,PCIe v2.1 (5.0 GT/s)
+
+Intel® Virtualization Technology for Connectivity
+On-chip QoS and Traffic Management,Yes
+Flexible Port Partitioning,Yes
+Virtual Machine Device Queues (VMDq),Yes
+PCI-SIG* SR-IOV Capable,Yes
+
+Advanced Technologies
+iWARP/RDMA,No
+Intel® Ethernet Power Management,Yes
+Intelligent Offloads,Yes
+Storage Over Ethernet,"iSCSI, NFS"

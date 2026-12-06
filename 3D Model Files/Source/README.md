@@ -1,0 +1,1 @@
+All sources of 3D models are to saved here as `.zip` files
