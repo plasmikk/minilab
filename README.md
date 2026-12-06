@@ -1,2 +1,2 @@
-# minilab
+# Minilab
 Miniature home lab in the 10" rack standard
