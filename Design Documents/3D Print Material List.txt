@@ -1,0 +1,11 @@
+[1] - Blanks: 5
+[ ] - PSU Mounts: 3
+[ ] - Airflow Blanks: 2
+[ ] - Lenovo Mini PC Mounts: 2
+[ ] - HP Mini PC Mount: 1
+[ ] - NETGEAR Switch Mount: 1
+[ ] - Power Passthru Blank: 1
+
+- patch panel: 1
+-----------------------------------------------
+Total: 16
