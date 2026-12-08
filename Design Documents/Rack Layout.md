@@ -1,26 +1,26 @@
 # Rack Layout
 ## Front
 +----------------------+
-|        Switch        |
-|        Patch         |
-|        Router        |
-|    Home Assistant    |
-|        Umbrel        |
-|     Airflow blank    |
-|     Blank (UPS)      |
-|     Blank (UPS)      |
+|(1)     Switch        |
+|(2)     Patch         |
+|(3)     Router        |
+|(4) Home Assistant    |
+|(5)     Umbrel        |
+|(6)  Airflow blank    |
+|(7)  Blank (UPS)      |
+|(8)  Blank (UPS)      |
 +----------------------+
 
 ## Rear:
 +--------------------------------+
-|        Airflow blank           |
-|            Blank               |
-|      Router PSU blank          |
-|         HA PSU blank           |
-|       Umbrel PSU blank         |
-|            Blank               |
-|         Blank (UPS)            |
-|  Blank (UPS, power passthru)   |
+|(1)     Airflow blank           |
+|(2)         Blank               |
+|(3)   Router PSU blank          |
+|(4)      HA PSU blank           |
+|(5)    Umbrel PSU blank         |
+|(6)         Blank               |
+|(7)      Blank (UPS)            |
+|(8) Blank (UPS, power passthru) |
 +--------------------------------+
 
 # Notes
