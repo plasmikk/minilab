@@ -1,5 +1,6 @@
-- First tag: codename
-- Second tag: server / networking / misc
+- First tag: rack codename
+- Second tag: codename
+- Third tag: 'server' / 'networking' / 'misc'
 # Location
 # Hardware
 # OS
