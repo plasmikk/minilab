@@ -1,4 +1,4 @@
-#mini-pc #ddr4 #server #ssd #lenovo #opnsense
+#mini-pc #ddr4 #server #ssd #lenovo #anakin
 # Hardware
 ## Form Factor
 - 1L Mini PC
@@ -41,3 +41,4 @@
 ## Applications
 # Support
 - [Manual](Lenovo%20Thinkstation%20m720q%20Manual.pdf)
+# Notes

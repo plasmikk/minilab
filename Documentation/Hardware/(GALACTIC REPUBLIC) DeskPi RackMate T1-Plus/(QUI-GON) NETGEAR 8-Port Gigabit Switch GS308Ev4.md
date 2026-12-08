@@ -1,4 +1,4 @@
-#netgear #switch #managed #gigabit 
+#netgear #switch #managed #gigabit #networking
 # Hardware
 ## Form Factor
 - fanless
