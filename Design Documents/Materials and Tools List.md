@@ -37,7 +37,7 @@ Total: 16
 ## Miscellaneous
 - Cable Ties
 # Notes
-- **26-12-07**: _NEMA-5-15 Extension Cables_ allow the CyberPower SE450G1 to be placed upright and take up approximately 3U. 
+- **26-12-07** (Updated **26-12-08**): _NEMA-5-15 Extension Cables_ allow the CyberPower SE450G1 to be placed upright and take up approximately ~~3U~~ 2U. 
 - **26-12-07**: _NEMA-5-15 Extension Cables_ ideal length <=1'.
 - **26-12-07**: S/FTP _CAT6a Patch Cables_ are ideal.
 - **26-12-07**: Velcro _Cable Ties_ are recommended. Zip ties will work just as well. 
