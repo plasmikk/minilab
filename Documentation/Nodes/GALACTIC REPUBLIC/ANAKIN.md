@@ -1,5 +1,6 @@
 #anakin #networking
 # Location
+- Front, U3
 # Hardware
 - [[Lenovo Thinkstation M720Q]]
 # OS
