@@ -19,10 +19,10 @@
 - [ ] Intel I350-T2: 1
 ## Rack Units
 3D Printable:
-- [ ] Blanks: 6
-- [ ] PSU Mounts: 3
-- [ ] Airflow Blanks: 2
-- [ ] Lenovo Mini PC Mounts: 2
+- [ ] Blank: 6
+- [ ] PSU Mount: 3
+- [ ] Airflow Blank: 2
+- [ ] Lenovo Mini PC Mount: 2
 - [ ] HP Mini PC Mount: 1
 - [ ] NETGEAR Switch Mount: 1
 
