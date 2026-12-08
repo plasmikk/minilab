@@ -6,4 +6,4 @@
 - Documentation: 
 - Install Guide: 
 # Notes
-- YY-MM-DD: (note)
+- **YY-MM-DD**: (note)
