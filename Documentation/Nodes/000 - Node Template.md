@@ -1,4 +1,5 @@
-- Tags go here
+- First tag: codename
+- Second tag: server / networking
 # Location
 # Hardware
 # OS
