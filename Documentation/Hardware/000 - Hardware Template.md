@@ -1,4 +1,4 @@
-- tags go here
+- Tags go here
 # Hardware
 ## Form Factor
 ## CPU
@@ -11,3 +11,5 @@
 ## OS
 ## Applications
 # Support
+# Notes
+- YY-MM-DD: (note)
