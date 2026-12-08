@@ -1,5 +1,5 @@
 # Locations
-- [[(KENOBI) HP EliteDesk 800 G3 Mini]]
+- [[HP EliteDesk 800 G3 Mini]]
 # Applications
 # Support
 - Project Website:
