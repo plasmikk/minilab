@@ -1,5 +1,5 @@
 - First tag: codename
-- Second tag: server / networking
+- Second tag: server / networking / misc
 # Location
 # Hardware
 # OS
