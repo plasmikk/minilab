@@ -1,4 +1,4 @@
-- [ ] **26-12-07**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
+- [x] **26-12-07**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
 - [ ] **26-12-07**: create documentation for Ubiquiti UAP-LR
 - [ ] **26-12-07**: create documentation for Ubiquiti UniFi Network Server
 - [ ] **26-12-07**: create printable [[Materials & Tools List]]
