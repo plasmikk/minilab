@@ -1,4 +1,4 @@
-#anakin #networking
+#galactic_republic #anakin #networking
 # Location
 - Front, U3
 # Hardware

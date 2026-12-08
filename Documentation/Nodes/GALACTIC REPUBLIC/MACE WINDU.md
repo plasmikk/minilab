@@ -1,4 +1,4 @@
-#mace_windu #misc
+#galactic_republic #mace_windu #misc
 # Location
 - U7, U8
 # Hardware

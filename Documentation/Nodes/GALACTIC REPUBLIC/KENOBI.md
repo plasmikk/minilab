@@ -1,4 +1,4 @@
-#kenobi #server
+#galactic_republic #kenobi #server
 # Location
 - Front, U5
 # Hardware

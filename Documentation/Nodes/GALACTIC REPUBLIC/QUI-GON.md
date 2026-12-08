@@ -1,4 +1,4 @@
-#qui-gon #networking
+#galactic_republic #qui-gon #networking
 # Location
 - Front, U1
 # Hardware

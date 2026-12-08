@@ -1,4 +1,4 @@
-#snips #server
+#galactic_republic #snips #server
 # Location
 - Front, U4
 # Hardware
