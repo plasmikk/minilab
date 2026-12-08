@@ -3,3 +3,5 @@
 - [ ] **26-12-07**: create documentation for Ubiquiti UniFi Network Server
 - [x] **26-12-07**: create printable [[Materials and Tools List]]
 - [ ] **26-12-08**: enter size of NETGEAR GS308Ev4, CyberPower SE450G1, and Ubiquiti UAP-LR to [[Materials and Tools List.xlsx]]
+- [ ] **26-12-08**: README: add how to use repo
+- [ ] **26-12-08**: README: add goals/future upgrades/expansions
