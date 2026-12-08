@@ -1,4 +1,5 @@
 - [x] **26-12-07**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
 - [ ] **26-12-07**: create documentation for Ubiquiti UAP-LR
 - [ ] **26-12-07**: create documentation for Ubiquiti UniFi Network Server
-- [ ] **26-12-07**: create printable [[Materials & Tools List]]
+- [x] **26-12-07**: create printable [[Materials and Tools List]]
+- [ ] **26-12-08**: enter size of NETGEAR GS308Ev4, CyberPower SE450G1, and Ubiquiti UAP-LR to [[Materials and Tools List.xlsx]]
