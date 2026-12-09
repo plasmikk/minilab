@@ -1,13 +1,14 @@
-- [x] **26-12-07**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
-- [x] **26-12-07**: create documentation for [[Ubiquiti UAP-LR]]
-- [x] **26-12-07**: create documentation for [[Ubiquiti UniFi Network Server]]
-- [x] **26-12-07**: create printable [[Materials and Tools List]]
-- [x] **26-12-08**: enter size of [[NETGEAR 8-Port Gigabit Switch GS308Ev4]], [[CyberPower SE450G1 450VA UPS]], and [[Ubiquiti UAP-LR]] to [[Materials and Tools List.xlsx]]
-- [ ] **26-12-08**: README: add how to use repo
-- [ ] **26-12-08**: README: add goals/future upgrades/expansions
-- [ ] **26-12-09**: add speed, interface to NIC section of [[000 - Hardware Template]]
-- [ ] **26-12-09**: make templates more verbose
-- [ ] **26-12-09**: add letter labels to notes for specification
-- [ ] **26-12-09**: add record-keeping notes under Documentation
-- [ ] **26-12-09**: remove verboseness from hardware documentation titles
-- [ ] **26-12-09**: add troubleshooting records template
+- [x] **26-12-07a**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
+- [x] **26-12-07b**: create documentation for [[Ubiquiti UAP-LR]]
+- [x] **26-12-07c**: create documentation for [[Ubiquiti UniFi Network Server]]
+- [x] **26-12-07d**: create printable [[Materials and Tools List]]
+- [x] **26-12-08a**: enter size of [[NETGEAR 8-Port Gigabit Switch GS308Ev4]], [[CyberPower SE450G1 450VA UPS]], and [[Ubiquiti UAP-LR]] to [[Materials and Tools List.xlsx]]
+- [ ] **26-12-08b**: README: add how to use repo
+- [ ] **26-12-08c**: README: add goals/future upgrades/expansions
+- [ ] **26-12-09a**: add speed, interface to NIC section of [[000 - Hardware Template]]
+- [ ] **26-12-09b**: make templates more verbose
+- [ ] **26-12-09c**: add letter labels to notes for specification
+- [ ] **26-12-09d**: add record-keeping notes under Documentation
+- [ ] **26-12-09e**: remove verboseness from hardware documentation titles
+- [ ] **26-12-09f**: add troubleshooting records template
+- [ ] **26-12-09g**: finish [[Umbrel OS]] documentation

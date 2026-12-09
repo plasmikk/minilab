@@ -1,2 +1,2 @@
-- **26-12-05**: All sources of 3D models are to saved here as `.zip` files
-- **26-12-07**: Source ZIPs should include model source webpage as `.pdf`
+- **26-12-05a**: All sources of 3D models are to saved here as `.zip` files
+- **26-12-07a**: Source ZIPs should include model source webpage as `.pdf`
