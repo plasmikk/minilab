@@ -5,3 +5,4 @@
 - [ ] **26-12-08**: enter size of NETGEAR GS308Ev4, CyberPower SE450G1, and Ubiquiti UAP-LR to [[Materials and Tools List.xlsx]]
 - [ ] **26-12-08**: README: add how to use repo
 - [ ] **26-12-08**: README: add goals/future upgrades/expansions
+- [ ] **26-12-09**: add speed, interface to NIC section of [[000 - Hardware Template]]
