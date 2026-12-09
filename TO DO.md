@@ -1,6 +1,6 @@
 - [x] **26-12-07**: create selection for form factor in [[000 - Hardware Template|000 - Hardware Template]]
 - [x] **26-12-07**: create documentation for [[Ubiquiti UAP-LR]]
-- [ ] **26-12-07**: create documentation for [[Ubiquiti UniFi Network Server]]
+- [x] **26-12-07**: create documentation for [[Ubiquiti UniFi Network Server]]
 - [x] **26-12-07**: create printable [[Materials and Tools List]]
 - [x] **26-12-08**: enter size of [[NETGEAR 8-Port Gigabit Switch GS308Ev4]], [[CyberPower SE450G1 450VA UPS]], and [[Ubiquiti UAP-LR]] to [[Materials and Tools List.xlsx]]
 - [ ] **26-12-08**: README: add how to use repo
