@@ -31,3 +31,5 @@
 - N/A
 # Support
 - [CyberPower SE450G1 User Manual](CyberPower%20SE450G1%20User%20Manual.pdf)
+- [CyberPower SE450G1 Datasheet](CyberPower%20SE450G1%20Datasheet.pdf)
+# Notes
