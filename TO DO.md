@@ -7,7 +7,7 @@
 - [ ] **26-12-08c**: README: add goals/future upgrades/expansions
 - [ ] **26-12-09a**: add speed, interface to NIC section of [[000 - Hardware Template]]
 - [ ] **26-12-09b**: make templates more verbose
-- [ ] **26-12-09c**: add letter labels to notes for specification
+- [x] **26-12-09c**: add letter labels to notes for specification
 - [ ] **26-12-09d**: add record-keeping notes under Documentation
 - [ ] **26-12-09e**: remove verboseness from hardware documentation titles
 - [ ] **26-12-09f**: add troubleshooting records template
