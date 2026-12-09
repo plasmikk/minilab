@@ -37,3 +37,4 @@
 # Support
 - [Maintenance and Service Manual](HP%20ELITEDESK%20800%20G3%20MAINTENANCE%20AND%20SERVICE%20MANUAL.pdf)
 - [Data Sheet](HP%20EliteDesk%20800%2035W.65W%20G3%20Desktop%20Mini%20PC.pdf)
+# Notes
