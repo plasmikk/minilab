@@ -25,3 +25,6 @@ N/A
 - N/A
 ## Applications
 - N/A
+# Support
+- [NETGEAR GS308Ev4 Datasheet](NETGEAR%20GS308Ev4%20Datasheet.pdf)
+# Notes
