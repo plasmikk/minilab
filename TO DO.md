@@ -10,3 +10,4 @@
 - [ ] **26-12-09**: add letter labels to notes for specification
 - [ ] **26-12-09**: add record-keeping notes under Documentation
 - [ ] **26-12-09**: remove verboseness from hardware documentation titles
+- [ ] **26-12-09**: add troubleshooting records template
