@@ -36,6 +36,7 @@ Total: 16
 - [ ] CAT6a 3' Patch Cable: 6
 ## Miscellaneous
 - Cable Ties
+- 1KG of PETG filament
 # Notes
 - **26-12-07a** (Updated **26-12-08**): _NEMA-5-15 Extension Cables_ allow the CyberPower SE450G1 to be placed upright and take up approximately ~~3U~~ 2U. 
 - **26-12-07b**: _NEMA-5-15 Extension Cables_ ideal length <=1'.
