@@ -12,3 +12,4 @@
 - [ ] **26-12-09e**: remove verboseness from hardware documentation titles
 - [ ] **26-12-09f**: add troubleshooting records template
 - [ ] **26-12-09g**: finish [[Umbrel OS]] documentation
+- [ ] **26-12-15a**: add 1KG PETG filament to printable materials and tools sheet
