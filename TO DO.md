@@ -13,3 +13,5 @@
 - [ ] **26-12-09f**: add troubleshooting records template
 - [ ] **26-12-09g**: finish [[Umbrel OS]] documentation
 - [ ] **26-12-15a**: add 1KG PETG filament to printable materials and tools sheet
+- [ ] **26-12-15b**: add Section 2 to [[README]] How to Use
+- [ ] **26-12-15c**: add notes to why each source inspired me in [[README]]
